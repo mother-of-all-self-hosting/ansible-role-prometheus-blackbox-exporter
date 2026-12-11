@@ -43,7 +43,7 @@ pip3 install -r ./molecule/requirements.txt
 
 ## Scenarios
 
-Currently there is one testing scenario available.
+Currently these testing scenarios are available:
 
 ### `default`
 
@@ -58,6 +58,10 @@ The stock `prom/blackbox-exporter` image ships a configuration file of its own, 
 - the version the running process reports matches `prometheus_blackbox_exporter_version`
 
 Everything is offline: the only thing probed is the exporter's own web server, reached by container name over the network the role created.
+
+### `default-stale-container`
+
+Tests that Prometheus blackbox exporter is still considered to need a restart when its configuration changed, but the service was not restarted afterwards (e.g. because a previous run failed midway).
 
 ## Running
 
