@@ -18,6 +18,8 @@ prometheus_blackbox_exporter_config_path: "{{ prometheus_blackbox_exporter_base_
 # renovate: datasource=docker depName=prom/blackbox-exporter versioning=semver
 prometheus_blackbox_exporter_version: v0.29.1
 
+prometheus_blackbox_exporter_architecture: amd64
+
 prometheus_blackbox_exporter_uid: ""
 prometheus_blackbox_exporter_gid: ""
 
